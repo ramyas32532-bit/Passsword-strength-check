@@ -1,4 +1,4 @@
-# 🔐 Password Strength Checker
+ Password Strength Checker
 
 A Python-based tool to evaluate the strength of passwords
 based on length, complexity, and common patterns.
